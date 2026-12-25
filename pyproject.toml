@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "server-watch"
+version = "0.1.0"
+description = "Local read-only SSH and UFW journal dashboard"
+requires-python = ">=3.12"
+dependencies = ["rich>=13.7,<15", "maxminddb>=2.6,<4"]
+
+[project.scripts]
+server-watch = "server_watch.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

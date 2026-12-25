@@ -1,0 +1,53 @@
+# Локальные журналы и данные Server Watch
+/.logs/
+*.log
+*.log.*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+*.db
+*.db-*
+*.mmdb
+GeoLite2-*.tar.gz
+GeoLite2-*.zip
+
+# Внутренние материалы разработки и настройки исполнителей
+/AGENTS.md
+/docs/
+/.codex/
+/.agents/
+/.mps-runs/
+
+# Окружения Python, сборка и проверки
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+/build/
+/dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+.coverage
+.coverage.*
+htmlcov/
+
+# Локальная конфигурация и ключи
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Редакторы и ОС
+.idea/
+.vscode/
+*.swp
+*~
+.DS_Store
+Thumbs.db

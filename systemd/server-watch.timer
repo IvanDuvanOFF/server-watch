@@ -1,0 +1,11 @@
+[Unit]
+Description=Collect Server Watch records every minute
+
+[Timer]
+OnCalendar=*-*-* *:*:00
+AccuracySec=1s
+Persistent=true
+Unit=server-watch.service
+
+[Install]
+WantedBy=timers.target
